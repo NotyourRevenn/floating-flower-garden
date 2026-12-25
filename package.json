@@ -1,0 +1,8 @@
+{
+  "name": "floating-flower-garden",
+  "private": true,
+  "description": "A heart-shaped flower garden at night with floating flowers forming a portrait.",
+  "scripts": {
+    "start": "npx --yes serve -l 5173 ."
+  }
+}
